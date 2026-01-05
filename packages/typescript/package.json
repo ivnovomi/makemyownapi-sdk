@@ -1,0 +1,26 @@
+{
+  "name": "makemyownapi-sdk",
+  "version": "0.1.0",
+  "description": "The official SDK for MakeMyOwnAPI. Because writing raw HTTP requests is so 2010.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint src/**/*.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "api",
+    "sdk",
+    "wrapper",
+    "magic",
+    "boilerplate-killer"
+  ],
+  "author": "Iván Dimitri",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^18.0.0"
+  }
+}

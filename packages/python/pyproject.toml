@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "makemyownapi-sdk"
+version = "0.0.1"
+description = "Python SDK for MakeMyOwnAPI"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
